@@ -16,6 +16,8 @@ A Python Flask-based web application that removes “Made with GAMMA” branding
 - Clean and lightweight interface
 - Download cleaned presentation instantly
 
+<img src="https://github.com/mdmuradhasanmedia/Gamma-Watermark-Remover-PPTX/blob/main/img.png?raw=true">
+
 ---
 
 ## Technologies Used
