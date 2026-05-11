@@ -95,17 +95,11 @@ Users are responsible for ensuring they have the legal right to modify uploaded 
 
 ## License
 
-Copyright (c) 2026 Murad Hasan
+This project is licensed under the MIT License.
 
-All rights reserved.
+You are free to use, modify, and distribute this software in accordance with the license terms.
 
-This project and its source code may not be copied, modified, redistributed,
-reuploaded, resold, or used commercially without explicit permission from
-the author.
-
-Removing or changing author credits is strictly prohibited.
-
-Unauthorized use of this project may result in copyright claims.
+See the LICENSE file for more information.
 
 ---
 
